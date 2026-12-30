@@ -1,0 +1,34 @@
+# Settings for the whole site.
+title: Maedelle Evans's Recipes
+# Whose recipes these are. Used on each page, in the recipe data and as the source in Paprika.
+cook: Maedelle Evans
+intro: One year, late in her life, Granny wrote down some of her recipes, put them in a notebook, and gave it to me for my birthday. I hope you enjoy them.
+# Address of the live site, with no slash at the end.
+base_url: "https://dcollie2.github.io/maedelle-evans-recipes"
+# Set to false to ask search engines not to list the site.
+search_engines: true
+# Shown on every recipe that has the line `cake_mix_note: true`. These are not her words.
+# A line that starts with a dash is one option, with its name before the colon.
+cake_mix_note: |
+  Cake mix boxes have shrunk. Her page doesn't give a size, so this assumes the older 18.25 oz box. Duncan Hines white and yellow mixes are now 15.25 oz, which is 3 oz (85 g) short. Make up the difference either way.
+  - Add cake mix: stir in 3 oz from a second box of the same mix, about 1/2 cup. A kitchen scale is more exact than a cup here.
+  - Add flour and sugar: whisk in 1/3 cup all-purpose flour, 3 1/2 tablespoons sugar and 1/2 teaspoon baking powder. The baking powder helps the extra flour rise.
+  - Other box sizes: use a second box, and add enough mix to reach 18.25 oz. Betty Crocker's white mix is 14.25 oz, so it needs 4 oz.
+# Photos of her, shown on the first page in this order. Files are in photos/family/.
+# alt describes the picture for people who can't see it. Add a `caption` line to show words under one.
+family_photos:
+  - file: maedelle-steps.jpg
+    alt: Maedelle sitting beside a man in a suit on the steps of a stone monument
+  - file: maedelle-snow.jpg
+    alt: Maedelle in a long coat and scarf, standing in the snow with a man and a small child
+  - file: maedelle-sofa.jpg
+    alt: Maedelle sitting on a sofa beside a man in a suit, with a white dog on her lap
+# The order of the groups on the first page, and the color of each tab: pink, green, red, orange or blue.
+# A recipe goes in the group named in its categories.
+groups:
+  Cakes: pink
+  Cookies: green
+  Pies: red
+  Desserts: pink
+  Main Dishes: orange
+  Salads and Sides: blue
